@@ -1,6 +1,6 @@
 # ✨ GrayQuest Fintech Onboarding Wizard
 
-A premium, high-fidelity digital onboarding experience designed with a sleek **"Quiet Luxury"** aesthetic. This wizard guides parents seamlessly through personal information inputs, OTP verification, profile analysis, and credit limit provisioning with native theme customization.
+A premium, high-fidelity digital onboarding experience designed with a sleek **"Quiet Luxury"** aesthetic. This prototype shows a parent's journey through personal information inputs, OTP verification, profile analysis, and credit limit provisioning with native theme customization.
 
 🎨 **Live Production App:** [fintech-onboarding-wizard.vercel.app](https://fintech-onboarding-wizard.vercel.app)
 
@@ -12,7 +12,7 @@ A premium, high-fidelity digital onboarding experience designed with a sleek **"
 *   **🌓 Native Light & Dark Themes:** Smooth light-to-dark switching using CSS variables (`next-themes`) that dynamically update layouts on the fly.
 *   **🪄 Immersive Step Transitions:** Framer Motion orchestration using customized 3D-like blur and horizontal slide animations.
 *   **🛡️ Dynamic Non-intrusive Validation:** Interactive form feedback highlighting exactly what's missing (e.g. "Select a school" or "Accept terms") right below the main action button.
-*   **📊 Animated Radar Scanner:** A high-end radial sweep radar animation evaluating credit worthiness in real-time.
+*   **📊 Animated Radar Scanner:** A radial sweep animation that illustrates the profile check. It runs on a timer; no credit check takes place.
 *   **📱 Optimized OTP UX:** Flex-oriented responsive OTP boxes scaled to fit perfectly down to `320px` width displays, featuring instant key navigation and cursor auto-focus.
 
 ---
@@ -50,8 +50,8 @@ To run the project locally on your machine, follow these steps:
 
 ---
 
-## 🛡️ Security & Integrity
-Secured with **256-bit encryption** and engineered with premium compliance layout designs matching RBI fintech regulatory partner specifications.
+## ⚠️ Prototype limits
+This is a front-end prototype. It has no backend, sends no OTPs, runs no bureau checks and has not been assessed for security or RBI compliance. Don't enter real personal details.
 
 ---
 *Developed with ❤️ for GrayQuest.*
